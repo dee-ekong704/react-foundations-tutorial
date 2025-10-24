@@ -1,0 +1,184 @@
+[00:00:07.985] Server  LOG      ✓ Ready in 5.7s
+[00:07:27.532] Server  LOG      ○ Compiling / ...
+[00:07:29.358] Server  ERROR    ⨯ ./app/page.js:1:10
+Ecmascript file had an error
+> 1 | import { useState } from 'react';
+    |          ^^^^^^^^
+  2 |  
+  3 | function Header({ title }) {
+  4 |   return <h1>{title ? title : 'Default title'}</h1>;
+
+You're importing a component that needs `useState`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
+
+ Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
+
+
+
+
+[00:07:33.354] Browser ERROR   uncaughtError: Error: ./app/page.js:1:10
+Ecmascript file had an error
+> 1 | import { useState } from 'react';
+    |          ^^^^^^^^
+  2 |  
+  3 | function Header({ title }) {
+  4 |   return <h1>{title ? title : 'Default title'}</h1>;
+
+You're importing a component that needs `useState`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
+
+ Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
+
+
+
+
+[00:07:33.649] Browser ERROR   ./app/page.js:1:10
+Ecmascript file had an error
+> 1 | import { useState } from 'react';
+    |          ^^^^^^^^
+  2 |  
+  3 | function Header({ title }) {
+  4 |   return <h1>{title ? title : 'Default title'}</h1>;
+
+You're importing a component that needs `useState`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
+
+ Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
+[00:07:33.755] Browser ERROR   ./app/page.js:1:10
+Ecmascript file had an error
+> 1 | import { useState } from 'react';
+    |          ^^^^^^^^
+  2 |  
+  3 | function Header({ title }) {
+  4 |   return <h1>{title ? title : 'Default title'}</h1>;
+
+You're importing a component that needs `useState`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
+
+ Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
+[00:07:34.160] Browser ERROR   ./app/page.js:1:10
+Ecmascript file had an error
+> 1 | import { useState } from 'react';
+    |          ^^^^^^^^
+  2 |  
+  3 | function Header({ title }) {
+  4 |   return <h1>{title ? title : 'Default title'}</h1>;
+
+You're importing a component that needs `useState`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
+
+ Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
+[00:14:06.723] Browser ERROR   ./app/page.js:1:10
+Ecmascript file had an error
+> 1 | import { useState } from 'react';
+    |          ^^^^^^^^
+  2 |  
+  3 | function Header({ title }) {
+  4 |   return <h1>{title ? title : 'Default title'}</h1>;
+
+You're importing a component that needs `useState`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
+
+ Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
+[00:14:30.504] Browser ERROR   ./app/page.js:1:10
+Ecmascript file had an error
+> 1 | import { useState } from 'react';
+    |          ^^^^^^^^
+  2 |  
+  3 | function Header({ title }) {
+  4 |   return <h1>{title ? title : 'Default title'}</h1>;
+
+You're importing a component that needs `useState`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
+
+ Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
+[00:14:34.868] Browser ERROR   ./app/page.js:1:10
+Ecmascript file had an error
+> 1 | import { useState } from 'react';
+    |          ^^^^^^^^
+  2 |  
+  3 | function Header({ title }) {
+  4 |   return <h1>{title ? title : 'Default title'}</h1>;
+
+You're importing a component that needs `useState`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
+
+ Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
+[00:14:34.872] Browser ERROR   ./app/page.js:1:10
+Ecmascript file had an error
+> 1 | import { useState } from 'react';
+    |          ^^^^^^^^
+  2 |  
+  3 | function Header({ title }) {
+  4 |   return <h1>{title ? title : 'Default title'}</h1>;
+
+You're importing a component that needs `useState`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
+
+ Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
+[00:25:29.719] Browser ERROR   ./app/page.js:1:10
+Ecmascript file had an error
+> 1 | import { useState } from 'react';
+    |          ^^^^^^^^
+  2 |  
+  3 | function Header({ title }) {
+  4 |   return <h1>{title ? title : 'Default title'}</h1>;
+
+You're importing a component that needs `useState`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
+
+ Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
+[00:25:34.167] Browser ERROR   ./app/page.js:1:10
+Ecmascript file had an error
+> 1 | import { useState } from 'react';
+    |          ^^^^^^^^
+  2 |  
+  3 | function Header({ title }) {
+  4 |   return <h1>{title ? title : 'Default title'}</h1>;
+
+You're importing a component that needs `useState`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
+
+ Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
+[00:25:41.648] Browser ERROR   ./app/page.js:1:10
+Ecmascript file had an error
+> 1 | import { useState } from 'react';
+    |          ^^^^^^^^
+  2 |  
+  3 | function Header({ title }) {
+  4 |   return <h1>{title ? title : 'Default title'}</h1>;
+
+You're importing a component that needs `useState`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
+
+ Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
+[00:25:41.648] Browser ERROR   ./app/page.js:1:10
+Ecmascript file had an error
+> 1 | import { useState } from 'react';
+    |          ^^^^^^^^
+  2 |  
+  3 | function Header({ title }) {
+  4 |   return <h1>{title ? title : 'Default title'}</h1>;
+
+You're importing a component that needs `useState`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
+
+ Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
+[00:26:25.073] Browser ERROR   ./app/page.js:1:10
+Ecmascript file had an error
+> 1 | import { useState } from 'react';
+    |          ^^^^^^^^
+  2 |  
+  3 | function Header({ title }) {
+  4 |   return <h1>{title ? title : 'Default title'}</h1>;
+
+You're importing a component that needs `useState`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
+
+ Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
+[00:26:51.309] Browser ERROR   ./app/page.js:1:10
+Ecmascript file had an error
+> 1 | import { useState } from 'react';
+    |          ^^^^^^^^
+  2 |  
+  3 | function Header({ title }) {
+  4 |   return <h1>{title ? title : 'Default title'}</h1>;
+
+You're importing a component that needs `useState`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
+
+ Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
+[00:29:48.522] Server  LOG      ✓ Compiled in 1550ms
+[00:30:09.462] Server  ERROR    ⨯ ReferenceError: useState is not defined
+[00:30:22.023] Server  LOG      ✓ Compiled in 159ms
+[00:31:32.197] Server  LOG      ✓ Compiled in 1737ms
+[00:31:40.253] Server  LOG      ✓ Compiled in 468ms
+[00:32:06.174] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:32:29.715] Browser ERROR   uncaughtError: ReferenceError: useState is not defined
+[00:36:14.866] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:36:36.702] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
